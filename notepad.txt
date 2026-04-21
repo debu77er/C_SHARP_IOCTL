@@ -1,0 +1,3 @@
+The DeviceIoControl function is a general-purpose interface 
+that can send control codes to a variety of devices. 
+Each control code represents an operation for the driver to perform. 
